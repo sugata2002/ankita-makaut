@@ -60,7 +60,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-ink/90 via-ink/45 to-ink" />
       </div>
 
-      <div className="hero-copy relative z-10 mx-auto flex min-h-[100svh] w-full max-w-7xl flex-col justify-end px-4 pb-8 pt-28 sm:px-6 sm:pb-12 sm:pt-32 lg:justify-center lg:px-10 lg:pb-16 lg:pt-24">
+      <div className="hero-copy relative z-10 mx-auto flex min-h-[100svh] w-full max-w-7xl flex-col justify-end px-4 pb-[20svh] pt-28 sm:px-6 sm:pb-16 sm:pt-32 lg:justify-center lg:px-10 lg:pb-16 lg:pt-24">
         <p className="hero-fade eyebrow mb-5 text-bone/80 sm:mb-7">
           <span className="inline-block h-px w-8 bg-raw sm:w-10" />
           {company.fullName} · Est. {company.founded}

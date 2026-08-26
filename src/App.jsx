@@ -5,6 +5,7 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Preloader from './components/Preloader'
 import ScrollProgress from './components/ScrollProgress'
+import ProtectInspect from './components/ProtectInspect'
 import Home from './pages/Home'
 import Portfolio from './pages/Portfolio'
 import Careers from './pages/Careers'
@@ -24,6 +25,7 @@ export default function App() {
       <a href="#content" className="skip-link">
         Skip to content
       </a>
+      <ProtectInspect />
       <Preloader />
       <ScrollProgress />
       <ScrollToTop />
